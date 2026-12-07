@@ -1,6 +1,8 @@
 Taxi – AI‑powered Articulator
 Try it out now!!! - https://taxi-nine-pi.vercel.app/home
 
+PS: This well articulated readme was written by Taxi, check demo below if you don't believe me🙂‍↔️.
+
 What it does
 Taxi turns raw thoughts into clear, well‑articulated messages. You speak or type your ideas, and the app returns a polished version ready to send.
 
@@ -32,6 +34,9 @@ Usage
 - Press “Generate” to receive a refined version of your message.
 - Save or export the result as needed.
 - Upgrade to Pro/Ultra for additional credits and features.
+
+Demo:
+<img width="1920" height="3046" alt="image" src="https://github.com/user-attachments/assets/f09d5e19-e04b-48e8-94be-4b6501254e3f" />
 
 The system i designed behind it(Summary):
 <img width="1405" height="537" alt="image" src="https://github.com/user-attachments/assets/925fd4ac-9ff1-47d4-b23b-04738ab413d9" />
